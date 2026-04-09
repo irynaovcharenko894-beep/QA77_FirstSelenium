@@ -4,8 +4,6 @@
 
 build/
 
-
-
 ### IntelliJ IDEA ###
 
 *.idea
@@ -29,9 +27,3 @@ gradlew
 !**/src/main/**/out/
 
 !**/src/test/**/out/
-
-
-
-### Mac OS ###
-
-#.DS_Store
